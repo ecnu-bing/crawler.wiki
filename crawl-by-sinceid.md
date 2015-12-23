@@ -1,3 +1,7 @@
 # 根据用户uid和微博sinceid爬取数据
-
- /src/main/java/GetStatus目录下的UpdateStatusToNow_ori.java用来根据一个uid_sinceid_totalnumber值来爬取数据，是更新微博数据的代码，需要提供名为uid_status的用户文件，其中每一行为一个uid_sinceid_totalnumber值。其中uid是要爬取的用户id，sinceid是上一次爬取该用户的最后一条微博，用来判断本次爬取的终止条件，totalnumber是上次爬取时该用户的微博总数，结合本次爬取的该用户的微博总数形成另一个终止条件。
+## 目录位置
+/src/main/java/GetStatus目录下的UpdateStatusToNow_ori.java是更新微博数据的代码。
+## sinceid和maxid
+每一条微博有一个id，在爬取数据时，可以指定名为sinceid的参数，爬取用户在该id之后发的微博；同样可以指定名为maxid的参数，爬取用户在该id之前发的微博。
+## 输入输出
+需要提供名为uid_status的文件，每一行为一个uid_sinceid_totalnumber值，其中uid是要爬取的用户id，sinceid是上一次爬取该用户的最后一条微博，用来判断本次爬取的终止条件，totalnumber是上次爬取时该用户的微博总数，结合本次爬取的该用户的微博总数形成另一个终止条件，根据该uid_sinceid_totalnumber信息来爬取本次更新需要爬取的数据。每一个id对应一个输出文本。
